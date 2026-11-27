@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Evidence Desk — Black Friday 2026 deals, checked</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Deal Evidence Desk</h1>
+  <p class="tagline">Black Friday &amp; Cyber Monday 2026 deals, each one read at a named store or a source that names the store — with an honest verdict on whether it is really a deal.</p>
+  <p class="checked-note">Prices checked 28 Nov 2026. Stores change prices without notice; the check time and source sit on every card.</p>
+</header>
+
+<section class="summary-strip" aria-label="Best deals first">
+  <h2>Start here: the strongest checked deals</h2>
+  <div id="summary" class="summary-items"></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="control control-search">Search
+    <input id="search" type="search" placeholder="Product, store or category">
+  </label>
+  <label class="control">Category
+    <select id="category"></select>
+  </label>
+  <label class="control">Store
+    <select id="store"></select>
+  </label>
+  <label class="control">Discount at least
+    <select id="discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off</option>
+      <option value="40">40% off</option>
+      <option value="50">50% off</option>
+    </select>
+  </label>
+  <label class="control">Sort by
+    <select id="sort">
+      <option value="verdict">Best verdict</option>
+      <option value="discount">Biggest discount</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+</section>
+
+<p id="count" class="count-line"></p>
+<main id="cards" class="cards"></main>
+
+<section class="comparisons" id="comparisons-section" aria-label="Same product at different stores">
+  <h2>Same product, different store</h2>
+  <p class="comparisons-note">Where the same product was checked at more than one store, the lowest checked price is marked.</p>
+  <div id="comparisons" class="compare-grid"></div>
+</section>
+
+<section class="verdict-legend" aria-label="How verdicts work">
+  <h2>How to read the verdicts</h2>
+  <ul>
+    <li><strong>True low</strong> — the lowest price found for this product in this sale, backed by a cross-store gap or a reported record low.</li>
+    <li><strong>Strong</strong> — a real cut worth acting on, without evidence it is the lowest ever.</li>
+    <li><strong>Routine</strong> — a fair sale price of the kind that returns in every big sale, or beaten at another store.</li>
+    <li><strong>Inflated list</strong> — the percentage leans on a list price the store seldom charges; judge the price, not the percentage.</li>
+  </ul>
+</section>
+
+<footer class="site-footer">
+  <p>Every discount percentage on this page is computed from the two prices printed on its card. Store links open the store's own listing for the product.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="verdict.js"></script>
+<script src="filters.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
